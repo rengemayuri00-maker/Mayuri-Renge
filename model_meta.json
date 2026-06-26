@@ -1,0 +1,43 @@
+{
+  "best_model_name": "Random Forest",
+  "uses_scaler": false,
+  "features": [
+    "humidity",
+    "wind_speed",
+    "meanpressure",
+    "month",
+    "day_of_year"
+  ],
+  "results": {
+    "Linear Regression": {
+      "RMSE": 2.3914,
+      "MAE": 1.9101,
+      "R2": 0.8531
+    },
+    "Ridge Regression": {
+      "RMSE": 2.4441,
+      "MAE": 1.9721,
+      "R2": 0.8466
+    },
+    "Lasso Regression": {
+      "RMSE": 2.5842,
+      "MAE": 2.1301,
+      "R2": 0.8285
+    },
+    "Random Forest": {
+      "RMSE": 1.7948,
+      "MAE": 1.3781,
+      "R2": 0.9173
+    },
+    "Gradient Boosting": {
+      "RMSE": 1.8452,
+      "MAE": 1.3952,
+      "R2": 0.9126
+    },
+    "SVR": {
+      "RMSE": 2.297,
+      "MAE": 1.7723,
+      "R2": 0.8645
+    }
+  }
+}
